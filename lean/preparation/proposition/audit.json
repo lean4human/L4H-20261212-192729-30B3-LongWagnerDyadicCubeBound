@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At exponent zero the group is trivial and only the empty subset is cube-free. The statement asks for an upper bound without a separate attainment claim.",
+      "clause": "source-claim",
+      "conclusion": "The proposed upper bound multiplies cardinality by eight and group order by five, which is the requested real density bound expressed without division.",
+      "definitions": "The cube predicate requires membership of all seven modular subset sums, including when two or more values coincide.",
+      "dependencies": "Mathlib provides cyclic residue groups, the finite-set count and the natural-number formulation of the size inequality.",
+      "hypotheses": "The order is a power of two and the only restriction on the finite subset is cube-freeness. No density hypothesis is supplied.",
+      "nonvacuity": "At exponent three the two indicated layers give five points, since the odd layer has four and the third layer has one.",
+      "quantifiers": "Every natural binary exponent and each three-cube-free subset of the corresponding cyclic group are quantified.",
+      "scope_and_credit": "Randelovic restates the upper-bound direction of Long and Wagner's Conjecture 5.1. Proposition 2 settles only its high odd-density case.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "a2a9fdafd60d4db6b4d5230ccd56c57202b30811f8923cba005328f0a72415d8",
+  "repository": "lean4human/L4H-20261212-192729-30B3-LongWagnerDyadicCubeBound",
+  "reviewer_operation": "site-review-towSOPjqzHAH9YH87zSqwfmYTt54GbawHCRFVEAKxtk",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Every natural binary exponent and each three-cube-free subset of the corresponding cyclic group are quantified. The cube predicate requires membership of all seven modular subset sums, including when two or more values coincide. The order is a power of two and the only restriction on the finite subset is cube-freeness. No density hypothesis is supplied. The proposed upper bound multiplies cardinality by eight and group order by five, which is the requested real density bound expressed without division. At exponent zero the group is trivial and only the empty subset is cube-free. The statement asks for an upper bound without a separate attainment claim. At exponent three the two indicated layers give five points, since the odd layer has four and the third layer has one. Mathlib provides cyclic residue groups, the finite-set count and the natural-number formulation of the size inequality. Randelovic restates the upper-bound direction of Long and Wagner's Conjecture 5.1. Proposition 2 settles only its high odd-density case.",
+  "source_digest": "9e919bcfa10aa404191cb368af9c2bba7382f506f958033ac6f6bf4f06c513c1",
+  "target_id": "proposition"
+}
