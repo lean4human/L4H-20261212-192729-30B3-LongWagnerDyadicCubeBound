@@ -9,5 +9,34 @@
   "harness_revision": "cf9d775bf15aa5f62dc9b0f89fcf0de95401c122",
   "repository": "lean4human/L4H-20261212-192729-30B3-LongWagnerDyadicCubeBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For every natural number $n$, every projective three-cube-free subset of the cyclic group of order $2^n$ has size at most $(5/8)2^n$.",
+          "title": "The Long–Wagner upper bound for projective cube-free sets",
+          "value": "The target is the upper-bound direction explicitly stated in this edition."
+        },
+        "zh": {
+          "statement": "对任意自然数 $n$，阶为 $2^n$ 的循环群中不含三维射影立方体的集合大小至多为 $(5/8)2^n$。",
+          "title": "Long 与 Wagner 的循环群射影立方体自由集合上界",
+          "value": "本题对应原文陈述《Long 与 Wagner 的循环群射影立方体自由集合上界》，给出可独立核验的 Lean 命题。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Jason Long",
+          "Adam Zsolt Wagner"
+        ],
+        "locator": "Section 1, page 2, Long–Wagner conjecture as restated",
+        "path": "README.md",
+        "prior_credit": "Jason Long and Adam Zsolt Wagner posed the extremal conjecture. The 2026 edition restates its upper-bound direction and establishes a restricted case. Sisyphus-usiy supplies a complete later argument in Section 1.3, Theorem A and Corollary C.",
+        "revision": "7960251aa44b78b88cb900be8278bf7f2d9c4c5f",
+        "sha256": "9e919bcfa10aa404191cb368af9c2bba7382f506f958033ac6f6bf4f06c513c1"
+      },
+      "state": "preparing",
+      "target_digest": "68f12171ffae9168f3973caf843958ed0213bc5d17d4b8b480aa341cc4a883c0"
+    }
+  }
 }
