@@ -24,6 +24,30 @@
           "value": "本题对应原文陈述《Long 与 Wagner 的循环群射影立方体自由集合上界》，给出可独立核验的 Lean 命题。"
         }
       },
+      "review": {
+        "boundary_cases": "For exponents zero, one and two the target is an upper bound only. It makes no equality assertion at those sizes.",
+        "correspondence": {
+          "conclusion": "The closed proposition states the full claimed bound or statement for all the source parameters.",
+          "correspondence": "Natural-number inequalities use cross multiplication of the source rational bounds by positive denominators.",
+          "definitions": "A projective cube consists of all nonempty sums of three generators. The generators may repeat.",
+          "hypotheses": "The quantified restrictions on the input agree with the arithmetic setting in the fixed edition.",
+          "reviewer": "site-review-towSOPjqzHAH9YH87zSqwfmYTt54GbawHCRFVEAKxtk",
+          "scope": "The target is the upper-bound direction explicitly stated in this edition.",
+          "source_statement": "The point quotation is from Section 1, page 2, Long–Wagner conjecture as restated of the cited edition."
+        },
+        "dependencies": "The frozen statement uses the finite set, number theoretic and ordered field definitions from Mathlib.",
+        "domains": "The Lean declaration binds the same finite sets and their natural-number sizes as the source.",
+        "evidence": {
+          "audit_sha256": "5bcabfe366959f6c040f4b2e41f9de31a419987639e8dc42bd68c5d8cf919af4",
+          "owner_pull_request": 1,
+          "proposal_sha256": "a2a9fdafd60d4db6b4d5230ccd56c57202b30811f8923cba005328f0a72415d8"
+        },
+        "nonvacuity": "The empty set avoids all cubes. In a nontrivial group, a set with a single element of order at least four also avoids the full projective cube.",
+        "preparer": "site-publication-7960251aa44b78b88cb900be8278bf7f2d9c4c5f",
+        "reviewer": "site-review-towSOPjqzHAH9YH87zSqwfmYTt54GbawHCRFVEAKxtk",
+        "source_sha256": "9e919bcfa10aa404191cb368af9c2bba7382f506f958033ac6f6bf4f06c513c1",
+        "target_digest": "68f12171ffae9168f3973caf843958ed0213bc5d17d4b8b480aa341cc4a883c0"
+      },
       "source": {
         "authors": [
           "Jason Long",
@@ -35,7 +59,7 @@
         "revision": "7960251aa44b78b88cb900be8278bf7f2d9c4c5f",
         "sha256": "9e919bcfa10aa404191cb368af9c2bba7382f506f958033ac6f6bf4f06c513c1"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "68f12171ffae9168f3973caf843958ed0213bc5d17d4b8b480aa341cc4a883c0"
     }
   }
