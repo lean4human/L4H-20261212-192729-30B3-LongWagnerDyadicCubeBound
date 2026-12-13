@@ -194,7 +194,7 @@ lemma disjoint_mul_sub_card_le {a : α} (b : α) {s t C : Finset α} (has : a �
       rw [← Int.ofNat_sub (card_le_card (mul_subset_mul_left hst)),
         ← card_sdiff_of_subset (mul_subset_mul_left hst)]
       norm_cast
-      gcongr #?_
+      gcongr Finset.card ?_
       refine fun x hx => mem_sdiff.mpr ⟨?_, ?_⟩
       · apply smul_finset_subset_smul (mem_union_left t has) (mem_sdiff.mp hx).1
       have hx' := (mem_sdiff.mp hx).2
